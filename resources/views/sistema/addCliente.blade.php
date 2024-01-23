@@ -115,6 +115,10 @@
 
 @section('js')
     <script>
+        console.log('Hi!');
+    </script>
+
+    <script>
         setTimeout(function() {
             document.getElementById("exito").style.display = "none";
         }, 4000);
