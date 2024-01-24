@@ -7,7 +7,6 @@
 @stop
 
 @section('content')
-    <p>Welcome to this beautiful admin panel.</p>
     <div class="card">
         <div class="card-body">
             {{-- Setup data for datatables --}}
